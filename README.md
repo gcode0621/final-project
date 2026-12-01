@@ -42,13 +42,3 @@ If a page shows an error, it also says how to fix it. After you change a view in
 | `style.css` | Colors and layout | No |
 
 To preview without deploying, download the repository and open `index.html` in a browser.
-
-## Instructors: publishing the template
-
-1. Create a new public repository in your own GitHub account and upload these files.
-2. In the repository's **Settings**, tick **Template repository**.
-3. Share the repository link with the class.
-
-To change the questions or view names, edit the `SCENARIOS` list at the top of `app.js`.
-
-The app only reads data. It sends the publishable key with each request, so each student's database must grant read access as described in the project guide (a `GRANT SELECT` to the `anon` role and a read policy on each table).
